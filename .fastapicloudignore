@@ -1,0 +1,8 @@
+!frontend/out/
+.env
+.env.*
+.env.txt
+frontend/node_modules/
+frontend/.next/
+frontend/test-results/
+frontend/playwright-report/

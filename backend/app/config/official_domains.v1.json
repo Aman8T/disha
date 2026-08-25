@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "suffixes": [
+    "gov.in",
+    "nic.in",
+    "ac.in"
+  ],
+  "domains": [
+    "scholarships.gov.in",
+    "myscheme.gov.in",
+    "nta.ac.in",
+    "exams.nta.ac.in",
+    "digilocker.gov.in",
+    "nad.digilocker.gov.in",
+    "pmvidyalaxmi.co.in",
+    "aicte-india.org",
+    "education.gov.in",
+    "ugc.gov.in"
+  ]
+}
